@@ -39,10 +39,17 @@ export const fetchWeather = async (lat: number, lon: number): Promise<{ weatherD
 
 export const fetchWeatherByIP = async (): Promise<{ weatherDesc: string; temp: string; city: string }> => {
   try {
-    const position = await new Promise<GeolocationPosition>((resolve, reject) => {
-      navigator.geolocation.getCurrentPosition(resolve, reject, { timeout: 5000 });
-    });
-    return await fetchWeather(position.coords.latitude, position.coords.longitude);
+    // 使用 IP-API 获取地理位置（免费，无需 HTTPS）
+    console.log('[Weather] 开始获取IP位置...');
+    const geoRes = await fetch('http://ip-api.com/json/?fields=status,country,city,lat,lon');
+    const geoData = await geoRes.json();
+    console.log('[Weather] IP位置结果:', geoData);
+
+    if (geoData.status !== 'success') {
+      throw new Error('IP geolocation failed');
+    }
+
+    return await fetchWeather(geoData.lat, geoData.lon);
   } catch (e) {
     console.error('Geolocation error:', e);
     return {

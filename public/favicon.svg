@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <circle cx="50" cy="50" r="45" fill="#ff69b4"/>
-  <circle cx="35" cy="40" r="8" fill="#333"/>
-  <circle cx="65" cy="40" r="8" fill="#333"/>
-  <path d="M30 60 Q50 80 70 60" stroke="#333" stroke-width="4" fill="none"/>
-  <text x="50" y="95" text-anchor="middle" font-size="12" fill="#333">Doro</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="64" cy="64" r="60" fill="#FFE4E1"/>
+  <ellipse cx="64" cy="64" rx="55" ry="55" fill="#FFB6C1"/>
+  <circle cx="45" cy="55" r="8" fill="#333"/>
+  <circle cx="83" cy="55" r="8" fill="#333"/>
+  <circle cx="48" cy="52" r="3" fill="#fff"/>
+  <circle cx="86" cy="52" r="3" fill="#fff"/>
+  <path d="M45 78 Q64 95 83 78" stroke="#333" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="30" cy="70" rx="8" ry="5" fill="#FF69B4" opacity="0.5"/>
+  <ellipse cx="98" cy="70" rx="8" ry="5" fill="#FF69B4" opacity="0.5"/>
 </svg>
